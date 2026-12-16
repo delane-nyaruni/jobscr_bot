@@ -15,7 +15,7 @@ django.setup()
 
 from scrapping_engine.models import JobBoard, DeadLink  # ADDED DeadLink here
 from utilities.seed_utils import load_json
-from utilities.geo_utils import generate_global_map
+from utilities.boards_geo_utils import generate_global_map
 from utilities.location_utils import infer_country_from_url  # IMPORTED NEW UTILITY
 
 # Load configurations from seed folder

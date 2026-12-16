@@ -152,7 +152,7 @@ def generate_global_map(html=False):
             {map_image_html}
         </div>
 
-        <div style="font-size: 13px; margin: auto 0, color: #333333;">
+        <div style="font-size: 13px; margin: 0, color: #333333;">
             <div style="margin-bottom: 8px; font-weight: bold; color: #000000;">Jobscr Behemoth Global Country Reach</div>
             <div style="border-top: 1px dashed #cccccc; margin-bottom: 8px;"></div>
             {bars_html}
