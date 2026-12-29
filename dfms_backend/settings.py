@@ -115,7 +115,7 @@ WSGI_APPLICATION = 'dfms_backend.wsgi.application'
 #     }
 # }
 
-# postgresdb
+# postgresdb con
 
 DATABASES = {
     'default': {
