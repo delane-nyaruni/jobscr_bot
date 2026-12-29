@@ -102,31 +102,31 @@ WSGI_APPLICATION = 'dfms_backend.wsgi.application'
 
 # mysql
 
-DATABASES = {
-    'default': {'PORT': '10252',
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'defaultdb',
-        'USER': 'avnadmin',
-        'PASSWORD': 'AVNS_XJnqd3owbmvkbGaj1i3',
-        'HOST': 'jobscr-mono-jobscr-mono.h.aivencloud.com',
-        'OPTIONS': {
-            'init_command': "SET sql_mode='STRICT_TRANS_TABLES'",
-        },
-    }
-}
+# DATABASES = {
+#     'default': {'PORT': '10252',
+#         'ENGINE': 'django.db.backends.mysql',
+#         'NAME': 'defaultdb',
+#         'USER': 'avnadmin',
+#         'PASSWORD': 'AVNS_XJnqd3owbmvkbGaj1i3',
+#         'HOST': 'jobscr-mono-jobscr-mono.h.aivencloud.com',
+#         'OPTIONS': {
+#             'init_command': "SET sql_mode='STRICT_TRANS_TABLES'",
+#         },
+#     }
+# }
 
 # postgresdb
 
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.postgresql',
-#         'NAME': 'defaultdb',        
-#         'USER': 'avnadmin',    
-#         'PASSWORD': '', 
-#         'HOST': 'pg-142e1b4-delaneoncodes-6fbe.k.aivencloud.com',
-#         'PORT': '12904',        
-#     }
-# }
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'defaultdb',        
+        'USER': 'avnadmin',    
+        'PASSWORD': 'AVNS_8AWsSfsSNzEPZ5rp5Bw', 
+        'HOST': 'jobscr-behemoth-jobscr-behemoth.g.aivencloud.com',
+        'PORT': '18361',        
+    }
+}
 
 # <-- Local DB Connection-->
 # postgresdb
