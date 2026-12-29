@@ -129,7 +129,7 @@ DATABASES = {
 }
 
 # <-- Local DB Connection-->
-# postgresdb
+# postgresdb conn
 
 # DATABASES = {
 #     'default': {
